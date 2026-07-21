@@ -241,6 +241,26 @@ details .a{padding:0 0 16px;font-size:14px;color:var(--muted);line-height:1.8;
 details .a b{color:var(--ink);font-weight:800}
 
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* ── 申込ボタン ── */
+.btns{display:flex;flex-direction:column;gap:9px;margin:16px 0 0}
+.btn{
+  display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+  border:1.5px solid var(--line);border-radius:4px;padding:14px 15px;
+  background:var(--surface);transition:border-color .15s, transform .12s;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn:hover,.btn:focus-visible{border-color:var(--akatsuki)}
+.btn:active{transform:scale(.994)}
+.btn:focus-visible{outline:2px solid var(--akatsuki);outline-offset:2px}
+.btn .txt{flex:1;min-width:0}
+.btn .bt{display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  font-size:15px;font-weight:800;letter-spacing:-.01em;line-height:1.5}
+.btn .bs{display:block;font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:1px}
+.btn .arw{flex:0 0 auto;font-size:15px;color:var(--muted);font-weight:400}
+.btn:hover .arw{color:var(--akatsuki)}
+.btn.rec{border-color:var(--akatsuki);background:color-mix(in srgb,var(--akatsuki) 5%,var(--surface))}
+.tag{flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.06em;
+  background:var(--akatsuki);color:#fff;border-radius:99px;padding:2px 9px;line-height:1.7}
 .shotblock{margin:20px 0 0;padding:0}
 .shotblock img{width:100%;height:auto;display:block;border-radius:4px;
   border:1px solid var(--line)}
@@ -570,11 +590,33 @@ footer b{color:var(--ink)}
   <div class="block">
     <h3>事前に自宅へ届けてもらう</h3>
     <p style="font-size:14px;margin-bottom:12px">申し込むと自宅に届きます。<b>事前に試着できる</b>のが最大の利点。</p>
-    <div class="rows">
-      <div class="row"><div class="k">やまどうぐ<br>レンタル屋</div><div class="v">6点 13,500円〜／7点 16,000円〜<br><small style="color:var(--muted);font-size:12.5px"><b>前日までキャンセル無料・全額返金。</b>1万円以上で送料無料。新宿店・河口湖店・五合目でも受取可</small></div></div>
-      <div class="row"><div class="k">そらのした</div><div class="v">7点 16,200円〜<br><small style="color:var(--muted);font-size:12.5px">全品モンベル等の一流メーカー製。3日前以降のキャンセルは50%</small></div></div>
-      <div class="row"><div class="k">LaMont</div><div class="v">7点 13,800〜15,800円 ＋保険料792円<br><small style="color:var(--muted);font-size:12.5px">デザイン性重視</small></div></div>
+    <div class="btns">
+      <a class="btn rec" href="https://www.yamarent.com/" target="_blank" rel="noopener">
+        <span class="txt">
+          <span class="bt">やまどうぐレンタル屋<span class="tag">おすすめ</span></span>
+          <span class="bs">6点 13,500円〜／7点 16,000円〜<br>
+          <b>前日までキャンセル無料・全額返金。</b>1万円以上で送料無料。新宿店・河口湖店・五合目でも受取可</span>
+        </span>
+        <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <a class="btn" href="https://www.soranoshita.net/fuji-climbing/" target="_blank" rel="noopener">
+        <span class="txt">
+          <span class="bt">そらのした</span>
+          <span class="bs">7点 16,200円〜<br>全品モンベル等の一流メーカー製。3日前以降のキャンセルは50%</span>
+        </span>
+        <span class="arw" aria-hidden="true">↗</span>
+      </a>
+      <a class="btn" href="https://lamont.jp/" target="_blank" rel="noopener">
+        <span class="txt">
+          <span class="bt">LaMont</span>
+          <span class="bs">7点 13,800〜15,800円 ＋保険料792円<br>パタゴニア・モンベル等。デザイン性重視</span>
+        </span>
+        <span class="arw" aria-hidden="true">↗</span>
+      </a>
     </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">
+      タップすると各社のサイトが開きます。申し込んだら幹事に一言だけ教えてください。
+    </p>
     <div class="note warn" style="margin-top:16px">
       <b class="t">靴だけは絶対に事前に試してください</b>
       富士登山でいちばん多い離脱理由は<b>靴ずれ</b>です。当日に初めて履く靴で12時間歩くのはそれ自体がリスクになります。届いたら家の中で履いて、階段を上り下りしてみてください。
