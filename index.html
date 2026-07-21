@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>富士登山 2026.8.16-17｜山頂でご来光</title>
+<meta name="description" content="2026年8月16日〜17日。吉田ルート・山岳ガイド付き・八合目泊・山頂でご来光・下山後に温泉。">
+<style>
+:root{
+  --ink:#141a24; --sub:#5a6473; --line:#e3e7ee; --bg:#fbfcfe; --card:#fff;
+  --brand:#1a3a6b; --accent:#e8622a; --accent2:#f5a623; --ok:#1c7a4f;
+  --shadow:0 1px 2px rgba(20,26,36,.05),0 8px 24px rgba(20,26,36,.06);
+  --r:14px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e9edf4;--sub:#98a3b4;--line:#28303d;--bg:#0e1219;--card:#161c26;
+    --brand:#7ba7e8;--accent:#ff8c52;--accent2:#ffc45c;--ok:#4cc38a;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);}
+}
+:root[data-theme="dark"]{
+  --ink:#e9edf4;--sub:#98a3b4;--line:#28303d;--bg:#0e1219;--card:#161c26;
+  --brand:#7ba7e8;--accent:#ff8c52;--accent2:#ffc45c;--ok:#4cc38a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}
+:root[data-theme="light"]{
+  --ink:#141a24;--sub:#5a6473;--line:#e3e7ee;--bg:#fbfcfe;--card:#fff;
+  --brand:#1a3a6b;--accent:#e8622a;--accent2:#f5a623;--ok:#1c7a4f;
+  --shadow:0 1px 2px rgba(20,26,36,.05),0 8px 24px rgba(20,26,36,.06);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+  line-height:1.75;font-size:16px;letter-spacing:.01em}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.35;letter-spacing:.005em}
+
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(170deg,#0b1a33 0%,#1a3a6b 42%,#7b4a86 68%,#e8622a 100%);
+  padding:52px 0 0}
+.hero .wrap{position:relative;z-index:2}
+.sun{position:absolute;right:-40px;top:70px;width:130px;height:130px;border-radius:50%;
+  background:radial-gradient(circle,#fff3c4 0%,#ffc45c 45%,rgba(255,140,82,0) 72%);
+  filter:blur(1px);z-index:1;opacity:.9}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin:0 0 10px}
+.hero h1{margin:0;font-size:clamp(28px,7.5vw,44px);font-weight:800;text-shadow:0 2px 20px rgba(0,0,0,.25)}
+.hero .date{margin:12px 0 4px;font-size:clamp(17px,4.4vw,22px);font-weight:700}
+.hero .dow{opacity:.75;font-size:14px;font-weight:400}
+.badges{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 0;padding:0;list-style:none}
+.badges li{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.26);
+  border-radius:999px;padding:5px 13px;font-size:13px;font-weight:600;backdrop-filter:blur(6px)}
+/* mountain silhouette */
+.range{display:block;width:100%;height:70px;margin-top:26px}
+
+/* countdown */
+.cd{display:flex;gap:8px;margin:22px 0 0}
+.cd div{flex:1;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+  border-radius:10px;padding:9px 4px;text-align:center;backdrop-filter:blur(6px)}
+.cd b{display:block;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+.cd span{font-size:10px;opacity:.8;letter-spacing:.1em}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:9px;padding-bottom:9px;
+  scrollbar-width:none}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;color:var(--sub);text-decoration:none;font-size:13px;font-weight:600;
+  padding:6px 11px;border-radius:8px;white-space:nowrap}
+nav a:hover{color:var(--ink);background:var(--line)}
+
+section{padding:38px 0 4px}
+h2{font-size:21px;margin:0 0 6px;display:flex;align-items:center;gap:9px}
+h2 .n{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand);color:#fff;
+  font-size:13px;font-weight:800;display:grid;place-items:center;letter-spacing:0}
+.lead{color:var(--sub);margin:0 0 20px;font-size:14.5px}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px;margin:14px 0;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:16.5px}
+
+/* key facts */
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;
+  box-shadow:var(--shadow)}
+.fact span{display:block;font-size:11.5px;color:var(--sub);letter-spacing:.09em;margin-bottom:3px}
+.fact b{font-size:17px;font-weight:800;line-height:1.4}
+.fact b small{font-size:12px;font-weight:600;color:var(--sub);display:block;margin-top:2px}
+@media(min-width:600px){.facts{grid-template-columns:repeat(4,1fr)}}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.tl:before{content:"";position:absolute;left:6px;top:12px;bottom:14px;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent2),var(--accent))}
+.tl li{position:relative;padding:0 0 20px}
+.tl li:before{content:"";position:absolute;left:-26px;top:8px;width:11px;height:11px;
+  border-radius:50%;background:var(--card);border:2.5px solid var(--brand)}
+.tl li.hi:before{border-color:var(--accent);background:var(--accent);
+  box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 20%,transparent)}
+.tl time{display:block;font-size:12.5px;font-weight:800;color:var(--brand);
+  font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.tl li.hi time{color:var(--accent)}
+.tl b{display:block;font-size:15.5px;margin:1px 0 2px}
+.tl p{margin:0;font-size:13.5px;color:var(--sub)}
+.dayhd{display:flex;align-items:baseline;gap:10px;margin:26px 0 14px;
+  padding-bottom:8px;border-bottom:2px solid var(--line)}
+.dayhd b{font-size:17px}
+.dayhd span{font-size:13px;color:var(--sub)}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+.tbl th,.tbl td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);
+  vertical-align:top}
+.tbl th{color:var(--sub);font-size:12.5px;font-weight:700;white-space:nowrap}
+.tbl td b{font-weight:800}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px -2px}
+.scroll .tbl{min-width:460px}
+
+/* callout */
+.note{border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 7%,transparent);
+  border-radius:0 10px 10px 0;padding:13px 15px;margin:15px 0;font-size:14px}
+.note.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,transparent)}
+.note.warn{border-color:#d9534f;background:color-mix(in srgb,#d9534f 8%,transparent)}
+.note b{display:block;margin-bottom:3px}
+
+/* gear checklist */
+.gear{list-style:none;margin:0;padding:0}
+.gear li{border-bottom:1px solid var(--line)}
+.gear li:last-child{border:0}
+.gear label{display:flex;align-items:flex-start;gap:11px;padding:11px 2px;cursor:pointer;
+  font-size:14.5px;-webkit-tap-highlight-color:transparent}
+.gear input{appearance:none;flex:0 0 auto;width:21px;height:21px;margin:1px 0 0;
+  border:2px solid var(--line);border-radius:6px;background:var(--card);cursor:pointer;
+  transition:.15s}
+.gear input:checked{background:var(--ok);border-color:var(--ok)}
+.gear input:checked+span{color:var(--sub);text-decoration:line-through}
+.gear input:checked:after{content:"✓";display:block;color:#fff;font-size:14px;font-weight:900;
+  text-align:center;line-height:17px}
+.prog{display:flex;align-items:center;gap:10px;margin:0 0 6px;font-size:13px;color:var(--sub)}
+.bar{flex:1;height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px;transition:.3s}
+
+/* deadline */
+.dl{list-style:none;margin:0;padding:0}
+.dl li{display:flex;gap:13px;padding:12px 0;border-bottom:1px solid var(--line)}
+.dl li:last-child{border:0}
+.dl .d{flex:0 0 82px;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;
+  color:var(--brand)}
+.dl li.crit .d{color:var(--accent)}
+.dl .t{font-size:14px}
+.dl .t small{display:block;color:var(--sub);font-size:12.5px;margin-top:1px}
+
+details{border:1px solid var(--line);border-radius:12px;margin:9px 0;background:var(--card);
+  overflow:hidden}
+details summary{padding:14px 16px;cursor:pointer;font-weight:700;font-size:14.5px;
+  list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:"+";font-size:19px;color:var(--sub);font-weight:400;flex:0 0 auto}
+details[open] summary:after{content:"−"}
+details .body{padding:0 16px 15px;font-size:14px;color:var(--sub)}
+details .body p{margin:0 0 8px}
+details .body p:last-child{margin:0}
+
+a{color:var(--brand)}
+footer{margin-top:44px;padding:26px 0 40px;border-top:1px solid var(--line);
+  color:var(--sub);font-size:12.5px}
+.hr{height:1px;background:var(--line);margin:34px 0 0;border:0}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sun"></div>
+  <div class="wrap">
+    <p class="kicker">Mt. Fuji · Yoshida Trail</p>
+    <h1>山頂で、<br>ご来光を見る。</h1>
+    <p class="date">2026年 8月16日 → 17日 <span class="dow">（日曜〜月曜・1泊2日）</span></p>
+    <ul class="badges">
+      <li>🏔 吉田ルート</li>
+      <li>🧭 山岳ガイド同行</li>
+      <li>🛖 八合目泊（確約）</li>
+      <li>🌅 山頂でご来光</li>
+      <li>♨️ 下山後に温泉</li>
+    </ul>
+    <div class="cd" id="cd">
+      <div><b id="cdd">–</b><span>DAYS</span></div>
+      <div><b id="cdh">–</b><span>HOURS</span></div>
+      <div><b id="cdm">–</b><span>MIN</span></div>
+      <div><b id="cds">–</b><span>SEC</span></div>
+    </div>
+  </div>
+  <svg class="range" viewBox="0 0 760 70" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,70 L0,66 C140,64 250,50 318,20 L326,14 L334,18 L342,11 L351,16 L360,9 L370,13
+             L380,7 L390,13 L400,9 L409,16 L418,11 L426,18 L434,14 L442,20
+             C510,50 620,64 760,66 L760,70 Z"
+          fill="var(--bg)"/>
+  </svg>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#outline">概要</a>
+    <a href="#route">行程</a>
+    <a href="#onsen">温泉</a>
+    <a href="#cost">費用</a>
+    <a href="#gear">装備</a>
+    <a href="#rental">レンタル</a>
+    <a href="#deadline">締切</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="outline">
+  <h2><span class="n">01</span>まず、これだけ</h2>
+  <p class="lead">富士山の山頂で日の出を見て、下りたら温泉に入って帰る。1泊2日。</p>
+
+  <div class="facts">
+    <div class="fact"><span>日程</span><b>8/16→17<small>日曜〜月曜</small></b></div>
+    <div class="fact"><span>費用</span><b>29,800<small>円／1人（込み）</small></b></div>
+    <div class="fact"><span>集合</span><b>7:10<small>新宿駅西口</small></b></div>
+    <div class="fact"><span>解散</span><b>17:30<small>新宿・17日</small></b></div>
+  </div>
+
+  <div class="note ok">
+    <b>申込は幹事がまとめて行います</b>
+    個別に予約すると、バスの座席・泊まる山小屋・出発時刻がバラバラになってしまいます。
+    参加が決まったら幹事に連絡してください。予約はこちらで一括して取ります。
+  </div>
+
+  <div class="card">
+    <h3>どんな2日間か</h3>
+    <p style="margin:0 0 10px;font-size:14.5px">
+      初日の朝に新宿を出て、昼過ぎに<b>五合目（標高2,305m）</b>から歩き始めます。
+      夕方までに<b>八合目の山小屋（3,205〜3,350m）</b>に入って、夕食のあと仮眠。
+    </p>
+    <p style="margin:0 0 10px;font-size:14.5px">
+      2日目は未明に山小屋を出発。暗いうちに登って、<b>山頂（3,710m）で日の出</b>を迎えます。
+      そのまま下山して、<b>富士山が見える温泉に2時間</b>浸かってから新宿へ戻ります。
+    </p>
+    <p style="margin:0;font-size:14.5px">
+      <b>山岳ガイドが同行</b>するので、登山が初めてでも大丈夫です。ペース配分も高山病対策もガイドが見てくれます。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>実際に自分の足で登るのは1,400m</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>地点</th><th>標高</th><th>区間</th></tr>
+      <tr><td><b>吉田口五合目</b><br><small style="color:var(--sub)">ここまでバス</small></td><td>2,305m</td><td>スタート</td></tr>
+      <tr><td><b>八合目の山小屋</b><br><small style="color:var(--sub)">1日目の宿</small></td><td>3,205〜3,350m</td><td>約900m／4〜5時間</td></tr>
+      <tr><td><b>吉田口山頂</b><br><small style="color:var(--sub)">ご来光</small></td><td>3,710m</td><td>約400〜500m／2〜4時間</td></tr>
+    </table></div>
+    <p style="margin:10px 0 0;font-size:13.5px;color:var(--sub)">
+      富士山は3,776mですが、五合目までバスで上がるので、歩くのは1,400mぶん。
+      しかも初日に八合目まで登り切るので、暗い中を歩く時間が短くて済みます。
+    </p>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="route">
+  <h2><span class="n">02</span>行程</h2>
+  <p class="lead">時刻は目安です。当日の天候とペースで前後します。</p>
+
+  <div class="dayhd"><b>1日目</b><span>8月16日（日）</span></div>
+  <ul class="tl">
+    <li><time>05:55 / 06:30 / 07:10</time><b>集合</b>
+      <p>横浜駅東口 5:55 ／ 東京駅八重洲口 6:30 ／ <b>新宿駅西口 7:10</b>（新宿発は7:30）</p></li>
+    <li><time>昼前後</time><b>富士山五合目 到着</b>
+      <p>標高2,305m。1時間ほど体を高さに慣らして、装備を整えます。<b>昼食は各自</b>（五合目で買うか、持参）</p></li>
+    <li><time>午後</time><b>登山開始</b>
+      <p>ガイドが先導。五合目 → 八合目まで4〜5時間かけてゆっくり登ります</p></li>
+    <li><time>夕方</time><b>八合目の山小屋 到着</b>
+      <p>夕食のあと仮眠。標高3,200m台なので、寝られなくても横になって休むことが大事です</p></li>
+  </ul>
+
+  <div class="dayhd"><b>2日目</b><span>8月17日（月）</span></div>
+  <ul class="tl">
+    <li><time>深夜</time><b>山小屋を出発</b>
+      <p>ヘッドライトを点けて山頂へ。八合目 → 山頂は2〜4時間</p></li>
+    <li class="hi"><time>04:50 – 05:00</time><b>山頂でご来光 🌅</b>
+      <p>吉田口山頂・標高3,710m。日の出の20分前には着いておきたいところ</p></li>
+    <li><time>朝</time><b>下山開始</b>
+      <p>下山専用道を通って五合目へ。目安は<b>11:00までに下山完了</b></p></li>
+    <li class="hi"><time>昼過ぎ</time><b>温泉 ♨️（約2時間）</b>
+      <p>富士山を眺めながら、下山直後の体を回復させます</p></li>
+    <li><time>17:30頃</time><b>新宿駅 着・解散</b></li>
+  </ul>
+
+  <div class="note">
+    <b>ご来光は天候次第です</b>
+    どのツアーも、日の出が見えることを保証していません。曇ることもあります。
+    ただ、雲の上に出るので晴天率は地上より高めです。
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="onsen">
+  <h2><span class="n">03</span>温泉</h2>
+  <p class="lead">下山後に約2時間。入浴料はツアー代金に含まれています。下の2施設のどちらかになります。</p>
+
+  <div class="card">
+    <h3>♨️ 山中湖温泉 紅富士の湯</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>泉質</th><td><b>アルカリ性単純温泉（pH10.3）</b>。神経痛・筋肉痛・関節痛に。長湯できるマイルドな湯</td></tr>
+      <tr><th>露天</th><td>庭園に面した大きな露天が2つ（石の湯・檜の湯）</td></tr>
+      <tr><th>眺め</th><td><b>どの湯船からも富士山が見えます</b></td></tr>
+      <tr><th>その他</th><td>寝湯・気泡湯・源泉ぬる湯・ミストサウナ・サウナ2種・岩盤浴・大広間・ほうとうの食堂</td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3>♨️ 富士山溶岩の湯 泉水（せんすい）</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>湯</th><td>富士山の<b>天然バナジウム水</b></td></tr>
+      <tr><th>特徴</th><td>浴壁・浴床に<b>富士山の溶岩</b>を使用。マイクロバブル発生装置あり</td></tr>
+      <tr><th>浴槽</th><td>露天・泡風呂・檜風呂・サウナ・ヒマラヤ岩塩風呂・二股炭酸カルシウム温泉・ナノバブル露天</td></tr>
+      <tr><th>眺め</th><td>露天から小庭園と<b>富士山</b></td></tr>
+    </table></div>
+  </div>
+
+  <div class="note ok">
+    <b>自分が登った山を、風呂から眺める</b>
+    どちらの施設も富士山が見えます。下山直後の2時間としては、かなり贅沢な使い方かと。
+    <b style="display:inline;font-weight:800">タオルと着替えを忘れずに。</b>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="cost">
+  <h2><span class="n">04</span>費用</h2>
+  <p class="lead">装備を持っているかどうかで変わります。</p>
+
+  <div class="card">
+    <h3>全員に共通してかかるもの</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>ツアー代</th><td><b>25,800円</b><br><small style="color:var(--sub)">往復バス・山岳ガイド・八合目の山小屋泊・規定の食事・下山後の温泉代・諸税 込み</small></td></tr>
+      <tr><th>富士山の通行料</th><td><b>4,000円</b><br><small style="color:var(--sub)">2026年から全ルートで必要。当日五合目で現金払い</small></td></tr>
+      <tr><th style="color:var(--accent)">小計</th><td><b style="font-size:18px">29,800円</b></td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3>これに足すもの</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>装備レンタル</th><td>0円（持っている人）／ 9,900〜16,000円（借りる人・<a href="#rental">詳細</a>）</td></tr>
+      <tr><th>五合目の昼食</th><td>各自。1,000円前後</td></tr>
+      <tr><th>山小屋での飲み物<br>・トイレ・お土産</th><td>3,000〜6,000円<br><small style="color:var(--sub)">山小屋のトイレは1回200〜300円。<b>100円玉を2,000円分</b>持っていくと安心</small></td></tr>
+    </table></div>
+  </div>
+
+  <div class="card">
+    <h3>結局いくらか</h3>
+    <div class="scroll"><table class="tbl">
+      <tr><th>装備を持っている</th><td><b>約33,000〜36,000円</b></td></tr>
+      <tr><th>ツアーのレンタル6点</th><td><b>約43,000〜46,000円</b></td></tr>
+      <tr><th>自宅配送レンタル6点</th><td><b>約46,000〜49,000円</b></td></tr>
+    </table></div>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="gear">
+  <h2><span class="n">05</span>装備</h2>
+  <p class="lead">タップでチェックできます。この端末に保存されるので、準備しながら使ってください。</p>
+
+  <div class="note warn">
+    <b>⚠️ 装備チェックがあります</b>
+    2026年の吉田ルートでは、<b>防寒着・上下セパレート式の雨具・登山靴</b>の3点が確認されます。
+    <b style="display:inline;font-weight:800">揃っていないと入山できません。</b>ここだけは必ず用意してください。
+  </div>
+
+  <div class="card">
+    <div class="prog"><span id="pg">0 / 0</span><div class="bar"><i id="pgb"></i></div></div>
+    <h3 style="margin-top:14px">必須</h3>
+    <ul class="gear" id="g1">
+      <li><label><input type="checkbox"><span>ハイカット / ミドルカットの<b>登山靴</b></span></label></li>
+      <li><label><input type="checkbox"><span>30L前後の登山用ザック</span></label></li>
+      <li><label><input type="checkbox"><span>ザックカバー・荷物を包む防水袋</span></label></li>
+      <li><label><input type="checkbox"><span><b>上下セパレート式</b>の防水透湿レインウェア<br><small style="color:var(--sub)">ポンチョ・傘は不可</small></span></label></li>
+      <li><label><input type="checkbox"><span>吸汗速乾のベースレイヤー</span></label></li>
+      <li><label><input type="checkbox"><span>長袖シャツ</span></label></li>
+      <li><label><input type="checkbox"><span>フリース</span></label></li>
+      <li><label><input type="checkbox"><span>薄手ダウンなどの<b>防寒着</b></span></label></li>
+      <li><label><input type="checkbox"><span>登山パンツ</span></label></li>
+      <li><label><input type="checkbox"><span>厚手の登山用靴下 ＋ 予備</span></label></li>
+      <li><label><input type="checkbox"><span>防寒用の手袋</span></label></li>
+      <li><label><input type="checkbox"><span>ニット帽・ネックウォーマー</span></label></li>
+      <li><label><input type="checkbox"><span>ヘッドライト ＋ 予備電池</span></label></li>
+      <li><label><input type="checkbox"><span>水 1〜2L</span></label></li>
+      <li><label><input type="checkbox"><span>行動食（ゼリー・ナッツ・羊羹・チョコ）</span></label></li>
+      <li><label><input type="checkbox"><span>現金（<b>100円玉を2,000円分</b>・トイレ用）</span></label></li>
+      <li><label><input type="checkbox"><span>スマホ ＋ モバイルバッテリー</span></label></li>
+      <li><label><input type="checkbox"><span>常備薬・痛み止め・絆創膏・靴ずれ対策</span></label></li>
+      <li><label><input type="checkbox"><span>タオル・ティッシュ・ウェットティッシュ</span></label></li>
+      <li><label><input type="checkbox"><span>ゴミ袋</span></label></li>
+      <li><label><input type="checkbox"><span>帽子・サングラス・日焼け止め</span></label></li>
+    </ul>
+
+    <h3 style="margin-top:22px">あると効くもの</h3>
+    <ul class="gear" id="g2">
+      <li><label><input type="checkbox"><span>トレッキングポール</span></label></li>
+      <li><label><input type="checkbox"><span>ショートスパッツ</span></label></li>
+      <li><label><input type="checkbox"><span>ヘルメット</span></label></li>
+      <li><label><input type="checkbox"><span>防塵マスク / ネックゲイター</span></label></li>
+      <li><label><input type="checkbox"><span>ゴーグル</span></label></li>
+      <li><label><input type="checkbox"><span>膝サポーター</span></label></li>
+      <li><label><input type="checkbox"><span><b>耳栓・アイマスク</b><br><small style="color:var(--sub)">山小屋の仮眠用。これは本当に効きます</small></span></label></li>
+      <li><label><input type="checkbox"><span>下山後の着替え・サンダル・バスタオル</span></label></li>
+    </ul>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="rental">
+  <h2><span class="n">06</span>レンタル</h2>
+  <p class="lead">装備を持っていない人向け。2つのやり方があります。</p>
+
+  <div class="card">
+    <h3>① 事前に自宅へ届けてもらう <span style="font-size:12px;background:var(--ok);color:#fff;padding:2px 8px;border-radius:99px;vertical-align:middle">おすすめ</span></h3>
+    <p style="margin:0 0 12px;font-size:14px">
+      申し込むと自宅に届きます。<b>事前に試着できる</b>のが最大の利点。
+    </p>
+    <div class="scroll"><table class="tbl">
+      <tr><th>会社</th><th>料金</th><th>特徴</th></tr>
+      <tr><td><b>やまどうぐ<br>レンタル屋</b><br><a href="https://www.yamarent.com/" target="_blank" rel="noopener">yamarent.com</a></td>
+          <td>6点 13,500円〜<br>7点 16,000円〜</td>
+          <td><b>前日までキャンセル無料・全額返金</b><br>1万円以上で送料無料<br>新宿店・河口湖店・五合目でも受取可</td></tr>
+      <tr><td><b>そらのした</b><br><a href="https://www.soranoshita.net/fuji-climbing/" target="_blank" rel="noopener">soranoshita.net</a></td>
+          <td>7点 16,200円〜</td>
+          <td>全品モンベル等の一流メーカー製<br>3日前以降のキャンセルは50%</td></tr>
+      <tr><td><b>LaMont</b></td>
+          <td>7点 13,800〜15,800円<br>＋保険料792円</td>
+          <td>デザイン性重視</td></tr>
+    </table></div>
+    <div class="note ok" style="margin-bottom:0">
+      <b>靴だけは絶対に事前に試してください</b>
+      富士登山でいちばん多い離脱理由は<b>靴ずれ</b>です。
+      当日に初めて履く靴で12時間歩くのは、それだけでリスクになります。
+      届いたら家の中で履いて、階段を上り下りしてみてください。
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>② ツアーに付けて、五合目で受け取る</h3>
+    <p style="margin:0 0 12px;font-size:14px">
+      受取・返却は富士山五合目のツアーカウンター。<b>往路で重い荷物を運ばなくて済みます</b>。安いのも利点。
+      ただし<b>試着はできません</b>。
+    </p>
+    <div class="scroll"><table class="tbl">
+      <tr><th>6点セット<br>9,900円</th><td>レインウェア上下＋スパッツ／登山靴／ザック30L／ザックカバー／トレッキングポール／ヘッドライト</td></tr>
+      <tr><th>12点セット<br>14,900円</th><td>上記＋フリース／防水ハット／膝サポーター／グローブ／防寒インナータイツ／ソックス<br><small style="color:var(--sub)">グローブ・フリース・膝サポーター・ソックスは<b>返却不要の新品</b></small></td></tr>
+    </table></div>
+    <p style="margin:10px 0 0;font-size:13.5px;color:var(--sub)">
+      こちらを使う場合は、ツアー申込と同時に幹事へ伝えてください。靴のサイズは23.0〜28.5cm（0.5cm刻み）。
+    </p>
+  </div>
+
+  <div class="note">
+    <b>申込は8月9日（日）までに</b>
+    どちらもレンタルの申込目安は利用の4〜7日前です。ぎりぎりだと在庫やサイズが選べなくなります。
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="deadline">
+  <h2><span class="n">07</span>締切</h2>
+  <p class="lead">★が動かせない日です。</p>
+
+  <div class="card">
+    <ul class="dl">
+      <li class="crit"><span class="d">7/26<small style="display:block;font-weight:400">日</small></span>
+        <span class="t"><b>★ 参加の返事はここまでに</b>
+        <small>この日を過ぎると、人数を減らしたときにキャンセル料が発生します</small></span></li>
+      <li><span class="d">7/31<small style="display:block;font-weight:400">金</small></span>
+        <span class="t">メンバー確定の目安<small>ここで人数を固めます</small></span></li>
+      <li class="crit"><span class="d">8/9<small style="display:block;font-weight:400">日</small></span>
+        <span class="t"><b>★ レンタル申込・装備チェック</b>
+        <small>借りる人はこの日までに申込。全員このページの装備リストで最終確認</small></span></li>
+      <li><span class="d">8/15<small style="display:block;font-weight:400">土</small></span>
+        <span class="t">変更の最終期限<small>これ以降は人数もグループも一切変更できません</small></span></li>
+      <li class="crit"><span class="d">8/16<small style="display:block;font-weight:400">日</small></span>
+        <span class="t"><b>★ 出発</b><small>新宿駅西口 7:10集合</small></span></li>
+      <li><span class="d">8/17<small style="display:block;font-weight:400">月</small></span>
+        <span class="t">山頂でご来光 → 下山 → 温泉 → 新宿17:30解散</span></li>
+    </ul>
+  </div>
+
+  <div class="note warn">
+    <b>席が先に埋まります</b>
+    このプラン、2026年8月はほとんどの日が<b>すでに満席</b>です。8/16は数少ない空いている日で、
+    お盆の最終日にあたるため動きが早いと見ています。
+    <b style="display:inline;font-weight:800">行けそうなら、早めに一報ください。</b>
+  </div>
+</section>
+
+<hr class="hr">
+
+<section id="faq">
+  <h2><span class="n">08</span>よくある質問</h2>
+
+  <details><summary>登山は初めてでも大丈夫？</summary>
+    <div class="body"><p>大丈夫です。<b>山岳ガイドが同行</b>して、ペース配分と高山病対策を見てくれます。
+    富士山の吉田ルートは道が整備されていて、鎖場や岩登りのような技術が要る場所もありません。</p>
+    <p>ただし<b>体力は要ります</b>。1日目に4〜5時間、2日目に登り2〜4時間＋下り3〜4時間。
+    普段まったく歩かない方は、7月のうちに1時間の散歩を何度かしておくと当日がだいぶ楽になります。</p></div></details>
+
+  <details><summary>高山病が心配です</summary>
+    <div class="body"><p>五合目で1時間ほど体を慣らしてから登り始めます。予防で効くのは
+    <b>①ゆっくり歩く ②こまめに水を飲む（1〜2L用意）③深く呼吸する ④山小屋で無理に寝ようとせず横になる</b>の4つです。</p>
+    <p>頭痛や吐き気が出たら、我慢せずすぐガイドに言ってください。早く伝えるほど対処できます。</p></div></details>
+
+  <details><summary>山小屋はどんな感じ？</summary>
+    <div class="body"><p>個室ではなく、蚕棚のような場所に人が並んで寝る形です。
+    夕食が出て、仮眠して、深夜に起きて出発します。</p>
+    <p><b>耳栓とアイマスクがあると睡眠の質がまるで変わります。</b>
+    トイレは有料（1回200〜300円）なので、100円玉を用意しておいてください。</p></div></details>
+
+  <details><summary>荷物はどうする？</summary>
+    <div class="body"><p>山に持っていくのは30L前後のザック1つ。
+    下山後の着替えなど山で使わないものは、バスに置いておけるか五合目のロッカーに預けます
+    （どちらになるかは幹事から追って連絡します）。</p></div></details>
+
+  <details><summary>雨だったら？</summary>
+    <div class="body"><p>雨でも決行します。だから<b>上下セパレート式のレインウェアが必須装備</b>になっています。
+    傘は使えません（風が強く、両手も塞がるため）。</p>
+    <p>荒天で中止になる場合はツアー会社の判断になります。決まり次第すぐ連絡します。</p></div></details>
+
+  <details><summary>剣ヶ峰（3,776m）には行くの？</summary>
+    <div class="body"><p>行きません。今回登るのは<b>吉田口の山頂・標高3,710m地点</b>です。
+    日本最高地点の剣ヶ峰へはそこからさらにお鉢巡りが必要で、通常のご来光プランには含まれていません。</p></div></details>
+
+  <details><summary>自分で申し込んだほうがいい？</summary>
+    <div class="body"><p><b>個別に申し込まないでください。</b>
+    別々に予約すると、バスの座席・泊まる山小屋・出発時刻がバラバラになってしまいます。</p>
+    <p>参加が決まったら幹事に連絡してください。<b>全員を同じグループとして一括で予約します。</b></p></div></details>
+
+  <details><summary>途中でリタイアしたくなったら？</summary>
+    <div class="body"><p>八合目の山小屋で待機して、下山するグループと合流する形になります。
+    ガイドに相談してください。無理に登り切ることより、全員が無事に帰ることが優先です。</p></div></details>
+</section>
+
+<footer>
+  <p style="margin:0 0 6px"><b>富士登山 2026.8.16 – 8.17</b>｜吉田ルート・山岳ガイド同行・八合目泊</p>
+  <p style="margin:0 0 6px">このページは参加メンバー向けの案内です。内容は2026年7月21日時点の情報にもとづいています。
+  料金・行程・空席状況は変わることがあります。</p>
+  <p style="margin:0">質問はすべて幹事まで。</p>
+</footer>
+
+</main>
+
+<script>
+/* countdown to 2026-08-16 07:10 JST */
+(function(){
+  var target = new Date('2026-08-16T07:10:00+09:00').getTime();
+  var d=document.getElementById('cdd'),h=document.getElementById('cdh'),
+      m=document.getElementById('cdm'),s=document.getElementById('cds');
+  function p(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var diff = target - Date.now();
+    if(diff<0){document.getElementById('cd').style.display='none';return}
+    d.textContent = Math.floor(diff/86400000);
+    h.textContent = p(Math.floor(diff/3600000)%24);
+    m.textContent = p(Math.floor(diff/60000)%60);
+    s.textContent = p(Math.floor(diff/1000)%60);
+  }
+  tick(); setInterval(tick,1000);
+})();
+
+/* gear checklist with persistence */
+(function(){
+  var boxes = Array.prototype.slice.call(document.querySelectorAll('.gear input'));
+  var KEY='fuji2026gear';
+  var saved={};
+  try{ saved = JSON.parse(localStorage.getItem(KEY)||'{}') }catch(e){}
+  var pg=document.getElementById('pg'), pgb=document.getElementById('pgb');
+  function render(){
+    var n=boxes.filter(function(b){return b.checked}).length;
+    pg.textContent = n+' / '+boxes.length;
+    pgb.style.width = (boxes.length? n/boxes.length*100:0)+'%';
+  }
+  boxes.forEach(function(b,i){
+    if(saved[i]) b.checked=true;
+    b.addEventListener('change',function(){
+      saved[i]=b.checked;
+      try{ localStorage.setItem(KEY,JSON.stringify(saved)) }catch(e){}
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>
